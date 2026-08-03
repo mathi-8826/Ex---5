@@ -1,0 +1,26 @@
+[
+  {
+    "id": "T001",
+    "fullName": "Teacher 1",
+    "email": "anitha.rao@school.com",
+    "phoneNumber": "9876543210",
+    "subject": "Mathematics",
+    "department": "Science",
+    "qualification": "M.Sc Mathematics",
+    "experience": "6",
+    "gender": "Female",
+    "address": "Chennai"
+  },
+  {
+    "id": "T002",
+    "fullName": "Teacher 2",
+    "email": "karthik.menon@school.com",
+    "phoneNumber": "9123456780",
+    "subject": "Physics",
+    "department": "Science",
+    "qualification": "M.Sc Physics",
+    "experience": "8",
+    "gender": "Male",
+    "address": "Coimbatore"
+  }
+]

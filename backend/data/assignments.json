@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "teacherId": "T001",
+    "studentIds": [
+      "S001"
+    ],
+    "updatedAt": "2026-08-03T05:42:34.577Z"
+  },
+  {
+    "id": 2,
+    "teacherId": "T002",
+    "studentIds": [
+      "S002"
+    ],
+    "updatedAt": "2026-08-03T05:27:49.012Z"
+  }
+]

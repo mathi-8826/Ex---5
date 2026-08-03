@@ -1,0 +1,36 @@
+[
+  {
+    "id": "S001",
+    "name": "Aarav",
+    "rollNumber": "R101",
+    "registerNumber": "REG101",
+    "department": "Science",
+    "year": "2",
+    "section": "A",
+    "gender": "Male",
+    "dateOfBirth": "2007-04-16",
+    "email": "aarav@student.com",
+    "phoneNumber": "9000000001",
+    "parentName": "Rajesh",
+    "parentPhone": "9000000101",
+    "address": "Madurai",
+    "teacherId": "T001"
+  },
+  {
+    "id": "S002",
+    "name": "Diya",
+    "rollNumber": "R102",
+    "registerNumber": "REG102",
+    "department": "Science",
+    "year": "2",
+    "section": "A",
+    "gender": "Female",
+    "dateOfBirth": "2007-09-01",
+    "email": "diya@student.com",
+    "phoneNumber": "9000000002",
+    "parentName": "Suresh",
+    "parentPhone": "9000000102",
+    "address": "Salem",
+    "teacherId": "T002"
+  }
+]

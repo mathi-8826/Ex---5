@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "studentId": "S002",
+    "teacherId": "T002",
+    "subject": "Physics",
+    "testName": "Unit X",
+    "marksObtained": 78,
+    "maximumMarks": 100,
+    "percentage": 78,
+    "grade": "B+",
+    "remarks": "Nice",
+    "createdAt": "2026-08-03T05:27:49.132Z"
+  }
+]
